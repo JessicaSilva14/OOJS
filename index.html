@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Notificações POO</title>
+    <!-- Mantenha apenas o link para o arquivo CSS externo -->
+    <link rel="stylesheet" href="./main.css">
+</head>
+<body>
+
+    <!-- A DIV ABAIXO É A CAIXA BRANCA QUE FALTAVA -->
+    <div class="container">
+        <h1>Enviar Notificação</h1>
+        
+        <form id="form-notificacao">
+            <select id="tipo">
+                <option value="email">E-mail</option>
+                <option value="sms">SMS</option>
+            </select>
+            <input type="text" id="destinatario" placeholder="Destinatário" required>
+            <input type="text" id="assunto" placeholder="Assunto (apenas e-mail)">
+            <textarea id="mensagem" placeholder="Mensagem" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+
+        <!-- Área de Feedback -->
+        <div id="saida" class="mensagem-saida"></div>
+        
+        <hr style="margin: 20px 0; border: 0; border-top: 1px solid #eee;">
+        
+        <h3>Histórico de Envios</h3>
+        <ul id="lista-historico">
+            <!-- As notificações aparecerão aqui -->
+        </ul>
+        
+        <button id="btn-limpar">Limpar Histórico</button>
+    </div> <!-- FIM DO CONTAINER -->
+
+    <script src="./main.js" type="module"></script>
+</body>
+</html>
